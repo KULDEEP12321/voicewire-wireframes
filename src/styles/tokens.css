@@ -1,0 +1,243 @@
+/* =========================================================================
+   RELAY — Colors & Typography (dark theme · teal accent)
+
+   Direction: dark, technical, product-forward. VAPI-style aesthetic —
+   near-black surfaces, teal accent for success / actions, mono for data.
+   ========================================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+:root {
+  /* ============================ DARK · DEFAULT ========================== */
+
+  /* Surfaces */
+  --bg:           #0A0B0C;      /* page default — near-black, cool undertone */
+  --bg-surface:   #13191A;      /* primary card surface */
+  --bg-surface-2: #1A2326;      /* elevated / hover */
+  --bg-muted:     #0F1416;      /* recessed surface */
+  --bg-inverse:   #FAFAF8;      /* light surface for inverted blocks */
+
+  /* Text */
+  --fg:           #E6EDED;      /* primary text */
+  --fg-soft:      #C3CFCF;      /* secondary */
+  --fg-muted:     #7A8585;      /* metadata, captions */
+  --fg-faint:     #4A5455;      /* very low emphasis, timestamps */
+  --fg-inverse:   #0A0B0C;      /* text on light surfaces */
+
+  /* Borders */
+  --border:        rgba(230, 237, 237, 0.06);
+  --border-strong: rgba(230, 237, 237, 0.14);
+
+  /* Accent · the teal that drives the brand in dark mode */
+  --teal:         #1FD5F9;
+  --teal-deep:    #0E9BAC;
+  --teal-soft:    rgba(31, 213, 249, 0.10);
+  --teal-glow:    rgba(31, 213, 249, 0.35);
+
+  /* Brass — premium accent, recalibrated for dark surfaces */
+  --brass:        #D9B068;      /* lifted to read against ink */
+  --brass-deep:   #B0884A;
+  --brass-soft:   rgba(217, 176, 104, 0.12);
+
+  /* Status (lifecycle) — vivid on dark surfaces */
+  --status-hot:        #FF5C5C;
+  --status-hot-soft:   rgba(255, 92, 92, 0.12);
+  --status-warm:       #F5B544;
+  --status-warm-soft:  rgba(245, 181, 68, 0.12);
+  --status-qualified:  #26E0C2;
+  --status-qualified-soft: rgba(38, 224, 194, 0.12);
+  --status-cold:       #7A8585;
+  --status-dnc:        #4A5455;
+
+  /* Legacy aliases — preserve names so prior cards keep rendering */
+  --paper:        var(--bg);
+  --ink:          var(--fg);
+  --signal-red:   var(--status-hot);
+  --hot-orange:   var(--status-warm);
+  --hunter-green: var(--status-qualified);
+  --smoke:        var(--fg-muted);
+  --smoke-soft:   var(--fg-faint);
+  --ink-soft:     var(--fg-soft);
+  --paper-deep:   var(--bg-muted);
+  --paper-edge:   var(--border);
+  --bg-elevated:  var(--bg-surface);
+  --rule:         var(--border);
+  --bg-accent:    var(--bg-muted);
+  --ink-10:       rgba(0,0,0,0.10);
+  --ink-20:       rgba(0,0,0,0.20);
+  --ink-40:       rgba(0,0,0,0.40);
+  --ink-60:       rgba(0,0,0,0.60);
+  --accent-premium: var(--brass);
+
+  /* ============================ TYPE ==================================== */
+  --font-sans:    'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --font-display: var(--font-sans);
+  --font-body:    var(--font-sans);
+  --font-annot:   var(--font-sans);
+  --font-stamp:   var(--font-mono);
+
+  --t-display:    clamp(48px, 7vw, 92px);
+  --t-h1:         clamp(36px, 5vw, 56px);
+  --t-h2:         clamp(26px, 3vw, 36px);
+  --t-h3:         20px;
+  --t-h4:         16px;
+  --t-body:       14.5px;
+  --t-small:      13px;
+  --t-tiny:       11px;
+
+  --lh-display: 1.02;
+  --lh-heading: 1.15;
+  --lh-body:    1.55;
+  --lh-mono:    1.5;
+
+  --tr-display:  -0.02em;
+  --tr-heading:  -0.015em;
+  --tr-body:     -0.005em;
+  --tr-mono:     0;
+  --tr-caps:     0.10em;
+
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-semi:    600;
+  --fw-bold:    700;
+
+  /* ============================ SPACING / RADII ========================= */
+  --s-0: 0; --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px;
+  --s-5: 20px; --s-6: 24px; --s-8: 32px; --s-10: 40px; --s-12: 48px;
+  --s-16: 64px; --s-20: 80px; --s-24: 96px;
+
+  --r-0: 0; --r-sm: 6px; --r-md: 10px; --r-lg: 14px; --r-xl: 18px; --r-2xl: 24px; --r-pill: 999px;
+
+  /* ============================ ELEVATION =============================== */
+  --shadow-1: 0 1px 2px rgba(0,0,0,0.3), 0 1px 0 rgba(255,255,255,0.02) inset;
+  --shadow-2: 0 8px 24px -12px rgba(0,0,0,0.5), 0 1px 0 rgba(255,255,255,0.03) inset;
+  --shadow-3: 0 24px 48px -20px rgba(0,0,0,0.7), 0 1px 0 rgba(255,255,255,0.04) inset;
+  --shadow-glow-teal: 0 0 30px -6px var(--teal-glow);
+  --shadow-glow-brass: 0 0 30px -6px rgba(217,176,104,0.4);
+  --shadow-glow-red:   0 0 30px -6px rgba(255,92,92,0.4);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in:  cubic-bezier(0.7, 0, 0.84, 0);
+  --dur-1: 120ms;
+  --dur-2: 200ms;
+  --dur-3: 320ms;
+}
+
+/* =========================================================================
+   ELEMENT DEFAULTS
+   ========================================================================= */
+
+html, body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
+  letter-spacing: var(--tr-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body.relay-paper::before { content: none; }
+
+h1, .h1 {
+  font-family: var(--font-display);
+  font-size: var(--t-h1);
+  line-height: var(--lh-heading);
+  letter-spacing: var(--tr-heading);
+  color: var(--fg);
+  font-weight: var(--fw-semi);
+  margin: 0 0 var(--s-6);
+}
+h2, .h2 {
+  font-family: var(--font-display);
+  font-size: var(--t-h2);
+  line-height: var(--lh-heading);
+  letter-spacing: var(--tr-heading);
+  font-weight: var(--fw-semi);
+  margin: 0 0 var(--s-5);
+}
+h3, .h3 {
+  font-family: var(--font-sans);
+  font-weight: var(--fw-semi);
+  font-size: var(--t-h3);
+  line-height: var(--lh-heading);
+  letter-spacing: var(--tr-heading);
+  margin: 0 0 var(--s-4);
+}
+h4, .h4 {
+  font-family: var(--font-sans);
+  font-weight: var(--fw-semi);
+  font-size: var(--t-h4);
+  margin: 0 0 var(--s-3);
+}
+p { margin: 0 0 var(--s-4); max-width: 66ch; }
+
+.label, .eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--t-tiny);
+  text-transform: uppercase;
+  letter-spacing: var(--tr-caps);
+  color: var(--fg-muted);
+  font-weight: var(--fw-semi);
+}
+
+.mono, code, kbd, samp, .num {
+  font-family: var(--font-mono);
+  font-feature-settings: "ss01", "zero";
+  letter-spacing: var(--tr-mono);
+}
+
+/* Status pills */
+.stamp, .pill-status {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: var(--fw-bold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 9px;
+  display: inline-flex; align-items: center; gap: 6px;
+  border-radius: var(--r-pill);
+  background: var(--bg-surface);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  transform: none;
+  white-space: nowrap;
+}
+.stamp--hot,       .pill-status--hot       { background: var(--status-hot-soft);       color: var(--status-hot);       border-color: rgba(255,92,92,0.30); }
+.stamp--warm,      .pill-status--warm      { background: var(--status-warm-soft);      color: var(--status-warm);      border-color: rgba(245,181,68,0.30); }
+.stamp--qualified, .pill-status--qualified { background: var(--status-qualified-soft); color: var(--status-qualified); border-color: rgba(38,224,194,0.30); }
+.stamp--cold,      .pill-status--cold      { background: rgba(122,133,133,0.10);       color: var(--fg-muted);         border-color: var(--border-strong); }
+.stamp--dnc,       .pill-status--dnc       { background: var(--bg-muted);              color: var(--fg-muted);         border-color: var(--border-strong); }
+.stamp--brass,     .pill-status--brass     { background: var(--brass-soft);            color: var(--brass);            border-color: rgba(217,176,104,0.30); }
+.stamp--teal       { background: var(--teal-soft);            color: var(--teal);             border-color: rgba(31,213,249,0.30); }
+
+/* Annotation */
+.annot {
+  font-family: var(--font-sans);
+  font-style: italic;
+  font-weight: var(--fw-medium);
+  font-size: 13px;
+  color: var(--fg-muted);
+  display: inline-block;
+}
+.annot--red   { color: var(--status-hot); }
+.annot--brass { color: var(--brass); }
+
+/* Links */
+a {
+  color: var(--teal);
+  text-decoration: none;
+  transition: color var(--dur-1) var(--ease-out);
+}
+a:hover { color: var(--fg); }
+
+::selection { background: var(--teal); color: var(--bg); }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(230,237,237,0.10); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(230,237,237,0.20); }

@@ -1,0 +1,21 @@
+# docker-compose for local production-mirror testing.
+# Usage:  docker compose up --build
+# Then:   open http://localhost:8080
+version: "3.9"
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: voicewire-wireframes:latest
+    container_name: voicewire-wireframes
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost/"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
